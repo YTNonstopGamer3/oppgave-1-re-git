@@ -9,3 +9,5 @@ noe
 They ran further and further into to the endless walls of the big trees.
 
 and then they se a wounded dragon pierced through its skin and when they see its pleading eyes they softened and they helped him.
+
+and  then a guy gets born thats name Josef Karaduman he showed what it is to be a real autist and a real dragon worrior.
