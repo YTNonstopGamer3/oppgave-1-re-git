@@ -7,3 +7,5 @@ and suddenly many people appear and then all starts to run in the woods.
 noe
 
 They ran further and further into to the endless walls of the big trees.
+
+and then they se a wounded dragon pierced through its skin and when they see its pleading eyes they softened and they helped him.
