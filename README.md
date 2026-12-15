@@ -1,3 +1,5 @@
 Hei dette er readme
 abcdefgh
 Hei på deg
+
+it was apon a time when dragons and humans co excist as friends and not enemies but one day something happend that dammaged the ballance beteewn dragons and humans and since that day there are continious fight between them.
